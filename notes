@@ -1,0 +1,305 @@
+HOW TO TRANSFER DATA FROM VIEWS TO TEMPLATE
+-------------------------------------------
+<form method ="post">
+    {% csrf_token %}
+<input type="text" name="name"/>
+<input type="number" name="mob"/>
+<input type="submit" value="GET VALUE"/>
+</form>
+
+
+============================================================
+x=request.POST.get("name")
+mobile=request.POST.get("mob")
+print(X)
+
+CSRF stand for cross site request forgery
+
+==========================================================
+
+def demo1(request):
+     x="ram"
+     y=45546312320
+     d={"name":x,"mobile":y}
+     request render (request,"index.html",d)
+
+index.html
+===========================================================
+{{data print}}
+{{name}}
+{{mobile}}
+
+===========================================================
+<script>
+alert("Data saved Successfully")
+location.href="http://www.tecpile.in"
+</script>
+===========================================================
+data=tblgallery.object.all()
+data => 10row
+
+in Python
+=================
+for r in data:
+        statement
+        statement
+====================================
+in DJANGO 
+
+{% for r in data %}
+  <div>TECHPILE</div>
+{% endfor %}
+
+=============================================
+tblcity
+===================
+cityname
+picture
+---------------------
+home work
+project 
+5 form in 5 html file
+
+==================================================================
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+<!--start menu-->
+        <div class="row menu bg-mycolor1">
+            <div class="col-sm-8 mx-auto">
+                <nav class="navbar navbar-expand-lg bg-body-tertiary" id="menu">
+                    <div class="container-fluid">
+                        <a class="navbar-brand" href="#"></a>
+                        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                            aria-expanded="false" aria-label="Toggle navigation">
+                            <span class="navbar-toggler-icon"></span>
+                        </button>
+                        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                                <li class="nav-item">
+                                    <a class="nav-link active" aria-current="page" href="/index/"><i
+                                            class="fa-solid fa-house ib "></i> Home</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="/package/">packages</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="/aboutus/">about us</a>
+                                </li>
+                                
+                                <li class="nav-item">
+                                    <a class="nav-link" href="/category/">Traveling Blogs</a>
+                                </li><li class="nav-item">
+                                    <a class="nav-link" href="/register/">Register</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="/login/">login</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="#"><i class="fa-solid fa-right-to-bracket ib"></i>
+                                        services</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="/gallery/"><i class="fa-brands fa-product-hunt ib"></i>
+                                        gallery</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="#"><i class="fa-solid fa-phone ib"></i> contact & support</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="/team/"><i class="fa-solid fa-phone ib"></i> Team</a>
+                               
+                                <!--
+                                <li class="nav-item dropdown">
+                                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                        aria-expanded="false">
+                                        Dropdown
+                                    </a>
+                                    
+                                    <ul class="dropdown-menu">
+                                        <li><a class="dropdown-item" href="#">Action</a></li>
+                                        <li><a class="dropdown-item" href="#">Another action</a></li>
+                                        <li>
+                                            <hr class="dropdown-divider">
+                                        </li>
+                                        <li><a class="dropdown-item" href="#">Something else here</a></li>
+                                    </ul>
+                                </li>
+                                
+                                <li class="nav-item">
+                                    <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+                                </li>
+                            </ul>
+                            -->
+                                
+                                
+                                
+                        </div>
+                    </div>
+                </nav>
+            </div>
+        </div>
+        <!--end menu-->
+======================================================
+<li class="nav-item dropdown">
+                                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                        aria-expanded="false">
+                                        Dropdown
+                                    </a>
+                                    
+                                    <ul class="dropdown-menu">
+                                        <li><a class="dropdown-item" href="#">Action</a></li>
+                                        <li><a class="dropdown-item" href="#">Another action</a></li>
+                                        <li>
+                                            <hr class="dropdown-divider">
+                                        </li>
+                                        <li><a class="dropdown-item" href="#">Something else here</a></li>
+                                    </ul>
+                                </li>
+                                
+                                <li class="nav-item">
+                                    <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+                                </li>
+                            </ul>
+
+
+====================================
+<!--start page heading-->
+    <hr class="w-50 mx-auto">
+    <p class=" text-center fs-3 mt-3">Login<b class="text-color1">form <i class="fa-solid fa-key "></i></b></p>
+    <p class="text-center">Lorem ipsum dolor sit amet consectetur adipisicing elit. Animi quibusdam soluta necessitatibus.</p>
+    <hr class="w-50 mx-auto">
+<!--end page heading-->
+
+<div class="row">
+    <div class="col-sm-6 mx-auto mb-3 bg-light p-5 mx-auto">
+        <form method="post" enctype="multipart/form-data">
+            {% csrf_token %}
+        
+            <input type="email" name="email" required placeholder="E-mail"class="form-control mb-3 shadow"/>
+            
+            <input type="password" name="passwd" required placeholder="Password"class="form-control mb-3 shadow"/>
+
+           
+            <input type="submit" Value="Login" class="form-control mb-3 shadow bg-mycolor1" />
+
+        </form>
+    </div>
+</div>
+=====================================================
+how to create session 
+
+request.session["email"]="abc@gmail.com"
+request.session["name"]="tanishq"
+request.session["userpic"]="abc"
+
+syntax:
+request.session["session"]="value"
+=====================================================================
+
+how to gat session on views.py
+-------------------------------------------
+x=request.session.get("SessionName")
+a=request.session.get("email")
+b=request.session.get("name")
+c=request.session.get("userpic")
+========================================================
+how to get session on template
+
+Templates.(base.html,index.html)
+{{request.session.name}}
+{{request.session.email}}
+{{request.session.userpic}}
+=======================================================
+
+how to delete session 
+-------------------------------------------
+del request.session["sessionName"]
+del request.session["email"]
+del request.session["Name"]
+del request.session["userpic"]
+
+=============================================
+{% for variable in collection %}
+
+
+{% endfor %}
+=============================================
+{% if condition %}
+statement1
+{% endif %}
+======================================
+{% if condition %}
+true statement
+{% elif condition2 %}
+statement2
+{% else %}
+false statement
+{% enfif %}
+======================================
+base.html
+{% if request.session.email %}
+{{request.session.email}}
+{% else %}
+guest@gmail.com
+=============================================
+
+=================================================================
+
+ <!--card start-->
+                    <div class="col-sm-3">
+                        <div class="card mx-auto shadow-lg">
+                            <img src="{% static 'images/a2.jpeg' %}" class="card-img-top" alt="...">
+                            <div class="card-body">
+                                <h5 class="card-title">butterfly</h5>
+                                <p class="card-text">Some quick example text to build on the card title and make up the
+                                    bulk of the card’s content.</p>
+                                <a href="#" class="btn btn-primary">know more</a>
+                            </div>
+                        </div>
+
+                    </div>
+                    <!--card end-->
+                    <!--card start-->
+                    <div class="col-sm-3">
+                        <div class="card mx-auto shadow-lg">
+                            <img src="{% static 'images/a2.jpeg' %}" class="card-img-top" alt="...">
+                            <div class="card-body">
+                                <h5 class="card-title">butterfly</h5>
+                                <p class="card-text">Some quick example text to build on the card title and make up the
+                                    bulk of the card’s content.</p>
+                                <a href="#" class="btn btn-primary">know more</a>
+                            </div>
+                        </div>
+
+                    </div>
+                    <!--card end--> <!--card start-->
+                    <div class="col-sm-3">
+                        <div class="card mx-auto shadow-lg">
+                            <img src="{% static 'images/a2.jpeg' %}" class="card-img-top" alt="...">
+                            <div class="card-body">
+                                <h5 class="card-title">butterfly</h5>
+                                <p class="card-text">Some quick example text to build on the card title and make up the
+                                    bulk of the card’s content.</p>
+                                <a href="#" class="btn btn-primary">know more</a>
+                            </div>
+                        </div>
+
+                    </div>
+                    <!--card end--> <!--card start-->
+                    <div class="col-sm-3">
+                        <div class="card mx-auto shadow-lg">
+                            <img src="{% static 'images/a2.jpeg' %}" class="card-img-top" alt="...">
+                            <div class="card-body">
+                                <h5 class="card-title">butterfly</h5>
+                                <p class="card-text">Some quick example text to build on the card title and make up the
+                                    bulk of the card’s content.</p>
+                                <a href="#" class="btn btn-primary">know more</a>
+                            </div>
+                        </div>
+
+                    </div>
+                    <!--card end-->
+                </div>
+            </div>
+        </div>
+        <!--end slider-->
